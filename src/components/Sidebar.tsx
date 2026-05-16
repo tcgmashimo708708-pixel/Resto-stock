@@ -13,7 +13,8 @@ import {
     Database,
     DatabaseZap,
     Menu,
-    X
+    X,
+    TrendingUp
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -26,6 +27,7 @@ const items = [
     { name: "仕入入力", href: "/purchases", icon: Calculator },
     { name: "売上入力", href: "/sales", icon: Calculator },
     { name: "ABC分析", href: "/abc-analysis", icon: BarChart3 },
+    { name: "軽食 提供数・食材量", href: "/snack-portions", icon: TrendingUp },
     { name: "GSバックアップ", href: "/backup", icon: Database },
     { name: "GS同期", href: "/sync", icon: DatabaseZap },
 ];
